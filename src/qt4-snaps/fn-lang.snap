@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "testCase": "fn-lang-36",
+    "outcome": "false-positive",
+    "expectedCode": "XPTY0004",
+    "got": [
+      "XPST0003"
+    ]
+  }
+]
