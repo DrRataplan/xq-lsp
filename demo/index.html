@@ -3,8 +3,50 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>xq-lsp playground</title>
+		<title>xq-lsp playground – XQuery editor with live diagnostics and completion</title>
+		<meta
+			name="description"
+			content="Try xq-lsp, an open-source XQuery 3.1 language server, in your browser. Live diagnostics, completion, hover and go-to-definition, plus an AST viewer. No install required."
+		/>
+		<link rel="canonical" href="https://xq-lsp.elliat.nl/" />
+		<meta name="theme-color" content="#1e1b4b" />
 		<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="xq-lsp" />
+		<meta property="og:title" content="xq-lsp playground – XQuery in your browser" />
+		<meta
+			property="og:description"
+			content="Open-source XQuery 3.1 language server with live diagnostics, completion, hover and go-to-definition. Try it without installing anything."
+		/>
+		<meta property="og:url" content="https://xq-lsp.elliat.nl/" />
+		<meta property="og:image" content="https://xq-lsp.elliat.nl/og-image.png" />
+		<meta property="og:image:type" content="image/png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="xq-lsp playground: XQuery language server in your browser" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="xq-lsp playground – XQuery in your browser" />
+		<meta
+			name="twitter:description"
+			content="Open-source XQuery 3.1 language server with live diagnostics, completion, hover and go-to-definition."
+		/>
+		<meta name="twitter:image" content="https://xq-lsp.elliat.nl/og-image.png" />
+
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "SoftwareApplication",
+				"name": "xq-lsp playground",
+				"url": "https://xq-lsp.elliat.nl/",
+				"applicationCategory": "DeveloperApplication",
+				"operatingSystem": "Any (web browser)",
+				"description": "Browser playground for xq-lsp, an open-source XQuery 3.1 language server.",
+				"image": "https://xq-lsp.elliat.nl/og-image.png",
+				"codeRepository": "https://github.com/DrRataplan/xq-lsp",
+				"offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+			}
+		</script>
 		<style>
 			* {
 				box-sizing: border-box;
