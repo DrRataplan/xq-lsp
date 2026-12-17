@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.11.0](https://github.com/DrRataplan/xq-lsp/compare/lsp-v1.10.0...lsp-v1.11.0) (2026-12-17)
+
+
+### Features
+
+* **typechecker:** narrow the typeswitch operand variable in matching case branches ([bd671ed](https://github.com/DrRataplan/xq-lsp/commit/bd671ed399f6e39fe1176c19f1a0855c214c338a))
+
+
+### Bug Fixes
+
+* **gha:** escape markdown in formatMarkdownSummary ([e3640ff](https://github.com/DrRataplan/xq-lsp/commit/e3640ff01fbbc04cdbda0deeebcc330997a23d86))
+
 ## [1.10.0](https://github.com/DrRataplan/xq-lsp/compare/lsp-v1.9.0...lsp-v1.10.0) (2026-11-24)
 
 
